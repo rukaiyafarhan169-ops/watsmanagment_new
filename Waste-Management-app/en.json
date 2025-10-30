@@ -1,0 +1,19 @@
+{
+  "signup": "Sign Up",
+  "login": "Login",
+  "fullName": "Full Name",
+  "fullNamePlaceholder": "Enter your full name",
+  "nicNumber": "NIC Number",
+  "nicNumberPlaceholder": "Enter your NIC number",
+  "phoneNumber": "Phone Number",
+  "phoneNumberPlaceholder": "Enter your phone number",
+  "province": "Province",
+  "district": "District",
+  "selectDistrict": "Select a district",
+  "cityTown": "City or Town",
+  "cityTownPlaceholder": "Enter your city or town",
+  "streetVillage": "Street or Village",
+  "streetVillagePlaceholder": "Enter your street or village",
+  "houseNumber": "House Number",
+  "houseNumberPlaceholder": "Enter your house number"
+}
